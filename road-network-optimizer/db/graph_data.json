@@ -1,0 +1,1 @@
+{"_default": {"1": {"from": "A", "to": "B", "weight": 8}, "2": {"from": "B", "to": "C", "weight": 10}, "3": {"from": "A", "to": "C", "weight": 11}, "4": {"from": "A", "to": "E", "weight": 13}, "5": {"from": "C", "to": "E", "weight": 6}, "6": {"from": "C", "to": "D", "weight": 3}, "7": {"from": "B", "to": "D", "weight": 12}, "8": {"from": "E", "to": "D", "weight": 4}}}
